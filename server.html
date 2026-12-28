@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server | Nine Gates wiki</title>
+<meta name="description" content="How to start a server to play in a group.">
+<link rel="icon" href="img/icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Golos+Text:wght@400;700&family=Handjet:wght@500&family=Jersey+20&display=swap"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#texto">Skip to content</a>
+<header class="lado"><div>
+<a class="marca" href="index.html"><img src="img/name.png" alt="Nine Gates" width="292" height="80"><span>wiki</span></a>
+<label class="busca"><span class="some">Search items and quests</span><input type="search" placeholder="Search items and quests" autocomplete="off" data-nada="Nothing found"></label>
+<div class="achados" hidden></div>
+<details class="menu" open><summary>Pages</summary><nav><ul><li><a href="index.html">Home</a></li><li><a href="eras.html">The eras</a></li><li><a href="guides.html">Mod guides</a></li><li><a href="recipes.html">Pack recipes</a></li><li><a href="survival.html">Survival</a></li><li><a href="server.html" aria-current=page>Server</a></li><li><a href="mods.html">Mod list</a></li><li><a href="help.html">Help</a></li></ul></nav></details>
+<nav class="linguas" aria-label="Language"><a href="pt/server.html" lang="pt" data-l="pt">Português</a><a href="server.html" lang="en" data-l="en" aria-current=true>English</a><a href="es/server.html" lang="es" data-l="es">Español</a><a href="ru/server.html" lang="ru" data-l="ru">Русский</a><a href="zh/server.html" lang="zh" data-l="zh">简体中文</a></nav>
+</div></header>
+<main id="texto">
+<h1>Server</h1><p class='abre'>How to start a server to play in a group.</p><ol><li>Install <a href='https://adoptium.net'>Java 21</a>.</li><li>Download the <b>Server Pack</b> from the Files tab on CurseForge and unzip everything into an empty folder.</li><li>Download two mods into the <code>mods</code> folder, because their authors only allow CurseForge to share them: <a href="https://www.curseforge.com/minecraft/mc-mods/structory-towers/files/7842394">Structory Towers</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/custom-nether-portals/files/8982155">Custom Nether Portals</a>.</li><li>Run <code>start.bat</code> on Windows or <code>start.sh</code> on Linux. The first run downloads NeoForge.</li><li>The server stops and creates <code>eula.txt</code>. Read the Minecraft EULA and, if you agree, change <code>false</code> to <code>true</code>.</li><li>Run start again. The first world takes a few minutes.</li></ol><ul><li>Every player needs the same version of Nine Gates.</li><li>The era belongs to each player, not to the server. One seal is enough for the whole group.</li><li>To change the memory, open the start file and edit <code>MEMORY</code>. For a group, use 8 GB or more.</li><li>To update, keep <code>world</code>, <code>server.properties</code>, <code>eula.txt</code> and the player lists, and replace <code>mods</code>, <code>config</code> and <code>kubejs</code>.</li></ul>
+<footer><p>Found a mistake? Tell us on <a href="https://discord.gg/yPHehdCnrg">Discord</a> or on <a href="https://github.com/Rakjsu/nine-gates/issues">GitHub</a>.</p><p>This wiki describes Nine Gates 0.10.4. Not an official Minecraft product. The mods belong to their authors.</p></footer>
+</main>
+<script src="wiki.js"></script>
+</body>
+</html>
